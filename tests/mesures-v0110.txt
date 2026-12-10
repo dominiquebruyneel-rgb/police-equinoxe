@@ -1,0 +1,72 @@
+Light
+   l_ink            282 ->     390
+   I_ink            135 ->     135
+   l_minus_I        147 ->     255
+   r_ink            443 ->     403
+   r_rsb             16 ->      86
+   rn              1585 ->    1615
+   m               1603 ->    1603
+   rn_minus_m       -18 ->      12
+   zero_ink        1074 ->     889
+   O_ink           1260 ->    1260
+   zero_over_O     0.85 ->    0.71
+Regular
+   l_ink            289 ->     441
+   I_ink            155 ->     155
+   l_minus_I        134 ->     286
+   r_ink            452 ->     413
+   r_rsb             10 ->      79
+   rn              1578 ->    1608
+   m               1595 ->    1595
+   rn_minus_m       -17 ->      13
+   zero_ink        1068 ->     887
+   O_ink           1255 ->    1255
+   zero_over_O     0.85 ->    0.71
+SemiBold
+   l_ink            302 ->     528
+   I_ink            189 ->     189
+   l_minus_I        113 ->     339
+   r_ink            470 ->     433
+   r_rsb             -1 ->      66
+   rn              1574 ->    1604
+   m               1585 ->    1585
+   rn_minus_m       -11 ->      19
+   zero_ink        1061 ->     888
+   O_ink           1250 ->    1250
+   zero_over_O     0.85 ->    0.71
+Bold
+   l_ink            308 ->     576
+   I_ink            208 ->     208
+   l_minus_I        100 ->     368
+   r_ink            481 ->     445
+   r_rsb             -8 ->      58
+   rn              1571 ->    1601
+   m               1579 ->    1579
+   rn_minus_m        -8 ->      22
+   zero_ink        1058 ->     889
+   O_ink           1246 ->    1246
+   zero_over_O     0.85 ->    0.71
+Italic
+   l_ink            386 ->     443
+   I_ink            400 ->     400
+   l_minus_I        -14 ->      43
+   r_ink            633 ->     598
+   r_rsb            -92 ->     -27
+   rn              1502 ->    1532
+   m               1490 ->    1490
+   rn_minus_m        12 ->      42
+   zero_ink        1089 ->     928
+   O_ink           1190 ->    1190
+   zero_over_O     0.92 ->    0.78
+BoldItalic
+   l_ink            436 ->     579
+   I_ink            453 ->     453
+   l_minus_I        -17 ->     126
+   r_ink            696 ->     658
+   r_rsb            -93 ->     -25
+   rn              1596 ->    1626
+   m               1559 ->    1559
+   rn_minus_m        37 ->      67
+   zero_ink        1105 ->     949
+   O_ink           1270 ->    1270
+   zero_over_O     0.87 ->    0.75

@@ -1,0 +1,18 @@
+Cabin Regular     x/cap=0.700 x=980 chasse a-z=24786 fût l=181 haut o=161 barre H=181 ratio horiz/vert=0.89
+   I (160, 0, 350, 1400) l (120, -20, 458, 1500) 1 (68, 0, 492, 1400) | O (80, -28, 1460, 1428) 0 (108, -28, 1288, 1428)
+   rn=1750 m=1754  cl=1380 d=1110
+equinoxe Regular  x/cap=0.800 x=1120 chasse a-z=22683 fût l=147 haut o=209 barre H=211 ratio horiz/vert=1.42
+   I (154, 0, 309, 1400) l (115, -20, 556, 1560) 1 (62, 0, 436, 1400) | O (70, -28, 1325, 1427) 0 (104, -28, 991, 1427)
+   rn=1608 m=1595  cl=1394 d=1018
+Cabin Bold        x/cap=0.700 x=980 chasse a-z=25472 fût l=249 haut o=205 barre H=241 ratio horiz/vert=0.82
+   I (154, 0, 410, 1400) l (116, -20, 484, 1500) 1 (90, 0, 544, 1400) | O (70, -28, 1450, 1428) 0 (116, -28, 1296, 1428)
+   rn=1764 m=1738  cl=1436 d=1142
+equinoxe Bold     x/cap=0.800 x=1120 chasse a-z=23024 fût l=204 haut o=262 barre H=279 ratio horiz/vert=1.28
+   I (138, 0, 346, 1400) l (104, -20, 680, 1560) 1 (83, 0, 474, 1400) | O (65, -28, 1311, 1427) 0 (108, -28, 997, 1427)
+   rn=1601 m=1579  cl=1519 d=1025
+fonts/equinoxe-Bold.ttf manquants FR: aucun
+fonts/equinoxe-BoldItalic.ttf manquants FR: aucun
+fonts/equinoxe-Italic.ttf manquants FR: aucun
+fonts/equinoxe-Light.ttf manquants FR: aucun
+fonts/equinoxe-Regular.ttf manquants FR: aucun
+fonts/equinoxe-SemiBold.ttf manquants FR: aucun

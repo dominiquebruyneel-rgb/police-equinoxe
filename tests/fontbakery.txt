@@ -1,0 +1,1565 @@
+/home/box/.local/lib/python3.13/site-packages/fontbakery/fonts_profile.py:103: UserWarning: Failed to load fontbakery.checks.vendorspecific.googlefonts.glyphsets.shape_languages: No module named 'shaperglot'
+  warnings.warn("Failed to load %s: %s" % (import_path, e))
+Start ... running 702 individual check executions.
+ >> contour_count
+    Check if each glyph has the recommended amount of contours.
+    with equinoxe-Bold.ttf
+
+    Rationale:                                                                
+                                                                                
+    Visually QAing thousands of glyphs by hand is tiring. Most glyphs can only  
+    be constructured in a handful of ways. This means a glyph's contour count   
+    will only differ slightly amongst different fonts, e.g a 'g' could either   
+    be 2 or 3 contours, depending on whether its double story or single story.  
+                                                                                
+    However, a quotedbl should have 2 contours, unless the font belongs to a    
+    display family.                                                             
+                                                                                
+    This check currently does not cover variable fonts because there's plenty   
+    of alternative ways of constructing glyphs with multiple outlines for each  
+    feature in a VarFont. The expected contour count data for this check is     
+    currently optimized for the typical construction of glyphs in static        
+    fonts.                                                                      
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/4829
+
+    WARN This check inspects the glyph outlines and detects the total number    
+         of contours in each of them. The expected values are infered from the  
+         typical ammounts of contours observed in a large collection of         
+         reference font families. The divergences listed below may simply       
+         indicate a significantly different design on some of your glyphs. On   
+         the other hand, some of these may flag actual bugs in the font such    
+         as glyphs mapped to an incorrect codepoint. Please consider reviewing  
+         the design and codepoint assignment of these to make sure they are     
+         correct.                                                               
+                                                                                
+         The following glyphs do not have the recommended number of contours:   
+                                                                                
+                                                                                
+          - Glyph name: uni00AD   Contours detected: 1    Expected: 0           
+                                                                                
+          - Glyph name: aogonek   Contours detected: 3    Expected: 2           
+                                                                                
+          - Glyph name: eogonek   Contours detected: 3    Expected: 2           
+                                                                                
+          - Glyph name: Uogonek   Contours detected: 2    Expected: 1           
+                                                                                
+          - Glyph name: uogonek   Contours detected: 2    Expected: 1           
+                                                                                
+          - Glyph name: ohorn Contours detected: 3    Expected: 2               
+                                                                                
+          - Glyph name: Uhorn Contours detected: 2    Expected: 1               
+                                                                                
+          - Glyph name: uhorn Contours detected: 2    Expected: 1               
+                                                                                
+          - Glyph name: uni01EA   Contours detected: 3    Expected: 2           
+                                                                                
+          - Glyph name: uni01EB   Contours detected: 3    Expected: 2           
+                                                                                
+          - 46 more.                                                            
+                                                                                
+                                                                                
+         Use -F or --full-lists to disable shortening of long lists. [code:     
+         contour-count]                                                         
+
+    Result: WARN
+
+ >> contour_count
+    Check if each glyph has the recommended amount of contours.
+    with equinoxe-BoldItalic.ttf
+
+    Rationale:                                                                
+                                                                                
+    Visually QAing thousands of glyphs by hand is tiring. Most glyphs can only  
+    be constructured in a handful of ways. This means a glyph's contour count   
+    will only differ slightly amongst different fonts, e.g a 'g' could either   
+    be 2 or 3 contours, depending on whether its double story or single story.  
+                                                                                
+    However, a quotedbl should have 2 contours, unless the font belongs to a    
+    display family.                                                             
+                                                                                
+    This check currently does not cover variable fonts because there's plenty   
+    of alternative ways of constructing glyphs with multiple outlines for each  
+    feature in a VarFont. The expected contour count data for this check is     
+    currently optimized for the typical construction of glyphs in static        
+    fonts.                                                                      
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/4829
+
+    WARN This check inspects the glyph outlines and detects the total number    
+         of contours in each of them. The expected values are infered from the  
+         typical ammounts of contours observed in a large collection of         
+         reference font families. The divergences listed below may simply       
+         indicate a significantly different design on some of your glyphs. On   
+         the other hand, some of these may flag actual bugs in the font such    
+         as glyphs mapped to an incorrect codepoint. Please consider reviewing  
+         the design and codepoint assignment of these to make sure they are     
+         correct.                                                               
+                                                                                
+         The following glyphs do not have the recommended number of contours:   
+                                                                                
+                                                                                
+          - Glyph name: uni00AD   Contours detected: 1    Expected: 0           
+                                                                                
+          - Glyph name: aogonek   Contours detected: 3    Expected: 2           
+                                                                                
+          - Glyph name: dcroat    Contours detected: 3    Expected: 2           
+                                                                                
+          - Glyph name: eogonek   Contours detected: 3    Expected: 2           
+                                                                                
+          - Glyph name: hbar  Contours detected: 2    Expected: 1               
+                                                                                
+          - Glyph name: Uogonek   Contours detected: 2    Expected: 1           
+                                                                                
+          - Glyph name: uogonek   Contours detected: 2    Expected: 1           
+                                                                                
+          - Glyph name: ohorn Contours detected: 3    Expected: 2               
+                                                                                
+          - Glyph name: Uhorn Contours detected: 2    Expected: 1               
+                                                                                
+          - Glyph name: uhorn Contours detected: 2    Expected: 1               
+                                                                                
+          - 50 more.                                                            
+                                                                                
+                                                                                
+         Use -F or --full-lists to disable shortening of long lists. [code:     
+         contour-count]                                                         
+
+    Result: WARN
+
+ >> contour_count
+    Check if each glyph has the recommended amount of contours.
+    with equinoxe-Italic.ttf
+
+    Rationale:                                                                
+                                                                                
+    Visually QAing thousands of glyphs by hand is tiring. Most glyphs can only  
+    be constructured in a handful of ways. This means a glyph's contour count   
+    will only differ slightly amongst different fonts, e.g a 'g' could either   
+    be 2 or 3 contours, depending on whether its double story or single story.  
+                                                                                
+    However, a quotedbl should have 2 contours, unless the font belongs to a    
+    display family.                                                             
+                                                                                
+    This check currently does not cover variable fonts because there's plenty   
+    of alternative ways of constructing glyphs with multiple outlines for each  
+    feature in a VarFont. The expected contour count data for this check is     
+    currently optimized for the typical construction of glyphs in static        
+    fonts.                                                                      
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/4829
+
+    WARN This check inspects the glyph outlines and detects the total number    
+         of contours in each of them. The expected values are infered from the  
+         typical ammounts of contours observed in a large collection of         
+         reference font families. The divergences listed below may simply       
+         indicate a significantly different design on some of your glyphs. On   
+         the other hand, some of these may flag actual bugs in the font such    
+         as glyphs mapped to an incorrect codepoint. Please consider reviewing  
+         the design and codepoint assignment of these to make sure they are     
+         correct.                                                               
+                                                                                
+         The following glyphs do not have the recommended number of contours:   
+                                                                                
+                                                                                
+          - Glyph name: uni00AD   Contours detected: 1    Expected: 0           
+                                                                                
+          - Glyph name: aogonek   Contours detected: 3    Expected: 2           
+                                                                                
+          - Glyph name: dcroat    Contours detected: 3    Expected: 2           
+                                                                                
+          - Glyph name: eogonek   Contours detected: 3    Expected: 2           
+                                                                                
+          - Glyph name: hbar  Contours detected: 2    Expected: 1               
+                                                                                
+          - Glyph name: Uogonek   Contours detected: 2    Expected: 1           
+                                                                                
+          - Glyph name: uogonek   Contours detected: 2    Expected: 1           
+                                                                                
+          - Glyph name: ohorn Contours detected: 3    Expected: 2               
+                                                                                
+          - Glyph name: Uhorn Contours detected: 2    Expected: 1               
+                                                                                
+          - Glyph name: uhorn Contours detected: 2    Expected: 1               
+                                                                                
+          - 50 more.                                                            
+                                                                                
+                                                                                
+         Use -F or --full-lists to disable shortening of long lists. [code:     
+         contour-count]                                                         
+
+    Result: WARN
+
+ >> contour_count
+    Check if each glyph has the recommended amount of contours.
+    with equinoxe-Light.ttf
+
+    Rationale:                                                                
+                                                                                
+    Visually QAing thousands of glyphs by hand is tiring. Most glyphs can only  
+    be constructured in a handful of ways. This means a glyph's contour count   
+    will only differ slightly amongst different fonts, e.g a 'g' could either   
+    be 2 or 3 contours, depending on whether its double story or single story.  
+                                                                                
+    However, a quotedbl should have 2 contours, unless the font belongs to a    
+    display family.                                                             
+                                                                                
+    This check currently does not cover variable fonts because there's plenty   
+    of alternative ways of constructing glyphs with multiple outlines for each  
+    feature in a VarFont. The expected contour count data for this check is     
+    currently optimized for the typical construction of glyphs in static        
+    fonts.                                                                      
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/4829
+
+    WARN This check inspects the glyph outlines and detects the total number    
+         of contours in each of them. The expected values are infered from the  
+         typical ammounts of contours observed in a large collection of         
+         reference font families. The divergences listed below may simply       
+         indicate a significantly different design on some of your glyphs. On   
+         the other hand, some of these may flag actual bugs in the font such    
+         as glyphs mapped to an incorrect codepoint. Please consider reviewing  
+         the design and codepoint assignment of these to make sure they are     
+         correct.                                                               
+                                                                                
+         The following glyphs do not have the recommended number of contours:   
+                                                                                
+                                                                                
+          - Glyph name: uni00AD   Contours detected: 1    Expected: 0           
+                                                                                
+          - Glyph name: aogonek   Contours detected: 3    Expected: 2           
+                                                                                
+          - Glyph name: eogonek   Contours detected: 3    Expected: 2           
+                                                                                
+          - Glyph name: Uogonek   Contours detected: 2    Expected: 1           
+                                                                                
+          - Glyph name: uogonek   Contours detected: 2    Expected: 1           
+                                                                                
+          - Glyph name: ohorn Contours detected: 3    Expected: 2               
+                                                                                
+          - Glyph name: Uhorn Contours detected: 2    Expected: 1               
+                                                                                
+          - Glyph name: uhorn Contours detected: 2    Expected: 1               
+                                                                                
+          - Glyph name: uni01EA   Contours detected: 3    Expected: 2           
+                                                                                
+          - Glyph name: uni01EB   Contours detected: 3    Expected: 2           
+                                                                                
+          - 46 more.                                                            
+                                                                                
+                                                                                
+         Use -F or --full-lists to disable shortening of long lists. [code:     
+         contour-count]                                                         
+
+    Result: WARN
+
+ >> contour_count
+    Check if each glyph has the recommended amount of contours.
+    with equinoxe-Regular.ttf
+
+    Rationale:                                                                
+                                                                                
+    Visually QAing thousands of glyphs by hand is tiring. Most glyphs can only  
+    be constructured in a handful of ways. This means a glyph's contour count   
+    will only differ slightly amongst different fonts, e.g a 'g' could either   
+    be 2 or 3 contours, depending on whether its double story or single story.  
+                                                                                
+    However, a quotedbl should have 2 contours, unless the font belongs to a    
+    display family.                                                             
+                                                                                
+    This check currently does not cover variable fonts because there's plenty   
+    of alternative ways of constructing glyphs with multiple outlines for each  
+    feature in a VarFont. The expected contour count data for this check is     
+    currently optimized for the typical construction of glyphs in static        
+    fonts.                                                                      
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/4829
+
+    WARN This check inspects the glyph outlines and detects the total number    
+         of contours in each of them. The expected values are infered from the  
+         typical ammounts of contours observed in a large collection of         
+         reference font families. The divergences listed below may simply       
+         indicate a significantly different design on some of your glyphs. On   
+         the other hand, some of these may flag actual bugs in the font such    
+         as glyphs mapped to an incorrect codepoint. Please consider reviewing  
+         the design and codepoint assignment of these to make sure they are     
+         correct.                                                               
+                                                                                
+         The following glyphs do not have the recommended number of contours:   
+                                                                                
+                                                                                
+          - Glyph name: uni00AD   Contours detected: 1    Expected: 0           
+                                                                                
+          - Glyph name: aogonek   Contours detected: 3    Expected: 2           
+                                                                                
+          - Glyph name: eogonek   Contours detected: 3    Expected: 2           
+                                                                                
+          - Glyph name: Uogonek   Contours detected: 2    Expected: 1           
+                                                                                
+          - Glyph name: uogonek   Contours detected: 2    Expected: 1           
+                                                                                
+          - Glyph name: ohorn Contours detected: 3    Expected: 2               
+                                                                                
+          - Glyph name: Uhorn Contours detected: 2    Expected: 1               
+                                                                                
+          - Glyph name: uhorn Contours detected: 2    Expected: 1               
+                                                                                
+          - Glyph name: uni01EA   Contours detected: 3    Expected: 2           
+                                                                                
+          - Glyph name: uni01EB   Contours detected: 3    Expected: 2           
+                                                                                
+          - 46 more.                                                            
+                                                                                
+                                                                                
+         Use -F or --full-lists to disable shortening of long lists. [code:     
+         contour-count]                                                         
+
+    Result: WARN
+
+ >> contour_count
+    Check if each glyph has the recommended amount of contours.
+    with equinoxe-SemiBold.ttf
+
+    Rationale:                                                                
+                                                                                
+    Visually QAing thousands of glyphs by hand is tiring. Most glyphs can only  
+    be constructured in a handful of ways. This means a glyph's contour count   
+    will only differ slightly amongst different fonts, e.g a 'g' could either   
+    be 2 or 3 contours, depending on whether its double story or single story.  
+                                                                                
+    However, a quotedbl should have 2 contours, unless the font belongs to a    
+    display family.                                                             
+                                                                                
+    This check currently does not cover variable fonts because there's plenty   
+    of alternative ways of constructing glyphs with multiple outlines for each  
+    feature in a VarFont. The expected contour count data for this check is     
+    currently optimized for the typical construction of glyphs in static        
+    fonts.                                                                      
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/4829
+
+    WARN This check inspects the glyph outlines and detects the total number    
+         of contours in each of them. The expected values are infered from the  
+         typical ammounts of contours observed in a large collection of         
+         reference font families. The divergences listed below may simply       
+         indicate a significantly different design on some of your glyphs. On   
+         the other hand, some of these may flag actual bugs in the font such    
+         as glyphs mapped to an incorrect codepoint. Please consider reviewing  
+         the design and codepoint assignment of these to make sure they are     
+         correct.                                                               
+                                                                                
+         The following glyphs do not have the recommended number of contours:   
+                                                                                
+                                                                                
+          - Glyph name: uni00AD   Contours detected: 1    Expected: 0           
+                                                                                
+          - Glyph name: aogonek   Contours detected: 3    Expected: 2           
+                                                                                
+          - Glyph name: eogonek   Contours detected: 3    Expected: 2           
+                                                                                
+          - Glyph name: Uogonek   Contours detected: 2    Expected: 1           
+                                                                                
+          - Glyph name: uogonek   Contours detected: 2    Expected: 1           
+                                                                                
+          - Glyph name: ohorn Contours detected: 3    Expected: 2               
+                                                                                
+          - Glyph name: Uhorn Contours detected: 2    Expected: 1               
+                                                                                
+          - Glyph name: uhorn Contours detected: 2    Expected: 1               
+                                                                                
+          - Glyph name: uni01EA   Contours detected: 3    Expected: 2           
+                                                                                
+          - Glyph name: uni01EB   Contours detected: 3    Expected: 2           
+                                                                                
+          - 46 more.                                                            
+                                                                                
+                                                                                
+         Use -F or --full-lists to disable shortening of long lists. [code:     
+         contour-count]                                                         
+
+    Result: WARN
+
+ >> math_signs_width
+    Check math signs have the same width.
+    with equinoxe-Bold.ttf
+
+    Rationale:                                                                
+                                                                                
+    It is a common practice to have math signs sharing the same width           
+    (preferably the same width as tabular figures accross the entire font       
+    family).                                                                    
+                                                                                
+    This probably comes from the will to avoid additional tabular math signs    
+    knowing that their design can easily share the same width.                  
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/3832
+
+    WARN The most common width is 820 among a set of 5 math glyphs. The         
+         following math glyphs have a different width, though:                  
+                                                                                
+         Width = 721: greater, less                                             
+                                                                                
+         Width = 940: logicalnot                                                
+                                                                                
+         Width = 779: multiply                                                  
+                                                                                
+         Width = 881: divide                                                    
+                                                                                
+         Width = 853: approxequal                                               
+                                                                                
+         Width = 756: greaterequal, lessequal [code: width-outliers]            
+
+    Result: WARN
+
+ >> math_signs_width
+    Check math signs have the same width.
+    with equinoxe-BoldItalic.ttf
+
+    Rationale:                                                                
+                                                                                
+    It is a common practice to have math signs sharing the same width           
+    (preferably the same width as tabular figures accross the entire font       
+    family).                                                                    
+                                                                                
+    This probably comes from the will to avoid additional tabular math signs    
+    knowing that their design can easily share the same width.                  
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/3832
+
+    WARN The most common width is 798 among a set of 2 math glyphs. The         
+         following math glyphs have a different width, though:                  
+                                                                                
+         Width = 774: plus                                                      
+                                                                                
+         Width = 772: less                                                      
+                                                                                
+         Width = 754: greater                                                   
+                                                                                
+         Width = 923: logicalnot                                                
+                                                                                
+         Width = 809: plusminus                                                 
+                                                                                
+         Width = 850: multiply                                                  
+                                                                                
+         Width = 859: divide                                                    
+                                                                                
+         Width = 784: minus                                                     
+                                                                                
+         Width = 805: approxequal                                               
+                                                                                
+         Width = 822: lessequal                                                 
+                                                                                
+         Width = 783: greaterequal [code: width-outliers]                       
+
+    Result: WARN
+
+ >> math_signs_width
+    Check math signs have the same width.
+    with equinoxe-Italic.ttf
+
+    Rationale:                                                                
+                                                                                
+    It is a common practice to have math signs sharing the same width           
+    (preferably the same width as tabular figures accross the entire font       
+    family).                                                                    
+                                                                                
+    This probably comes from the will to avoid additional tabular math signs    
+    knowing that their design can easily share the same width.                  
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/3832
+
+    WARN The most common width is 788 among a set of 4 math glyphs. The         
+         following math glyphs have a different width, though:                  
+                                                                                
+         Width = 772: plus                                                      
+                                                                                
+         Width = 769: less                                                      
+                                                                                
+         Width = 774: greater                                                   
+                                                                                
+         Width = 921: logicalnot                                                
+                                                                                
+         Width = 804: multiply                                                  
+                                                                                
+         Width = 845: divide                                                    
+                                                                                
+         Width = 765: minus                                                     
+                                                                                
+         Width = 806: approxequal                                               
+                                                                                
+         Width = 812: lessequal [code: width-outliers]                          
+
+    Result: WARN
+
+ >> math_signs_width
+    Check math signs have the same width.
+    with equinoxe-Light.ttf
+
+    Rationale:                                                                
+                                                                                
+    It is a common practice to have math signs sharing the same width           
+    (preferably the same width as tabular figures accross the entire font       
+    family).                                                                    
+                                                                                
+    This probably comes from the will to avoid additional tabular math signs    
+    knowing that their design can easily share the same width.                  
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/3832
+
+    WARN The most common width is 793 among a set of 4 math glyphs. The         
+         following math glyphs have a different width, though:                  
+                                                                                
+         Width = 752: greater, less                                             
+                                                                                
+         Width = 976: logicalnot                                                
+                                                                                
+         Width = 823: plusminus                                                 
+                                                                                
+         Width = 738: multiply                                                  
+                                                                                
+         Width = 854: divide                                                    
+                                                                                
+         Width = 827: approxequal                                               
+                                                                                
+         Width = 761: greaterequal, lessequal [code: width-outliers]            
+
+    Result: WARN
+
+ >> math_signs_width
+    Check math signs have the same width.
+    with equinoxe-Regular.ttf
+
+    Rationale:                                                                
+                                                                                
+    It is a common practice to have math signs sharing the same width           
+    (preferably the same width as tabular figures accross the entire font       
+    family).                                                                    
+                                                                                
+    This probably comes from the will to avoid additional tabular math signs    
+    knowing that their design can easily share the same width.                  
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/3832
+
+    WARN The most common width is 800 among a set of 4 math glyphs. The         
+         following math glyphs have a different width, though:                  
+                                                                                
+         Width = 742: greater, less                                             
+                                                                                
+         Width = 964: logicalnot                                                
+                                                                                
+         Width = 821: plusminus                                                 
+                                                                                
+         Width = 749: multiply                                                  
+                                                                                
+         Width = 861: divide                                                    
+                                                                                
+         Width = 834: approxequal                                               
+                                                                                
+         Width = 758: greaterequal, lessequal [code: width-outliers]            
+
+    Result: WARN
+
+ >> math_signs_width
+    Check math signs have the same width.
+    with equinoxe-SemiBold.ttf
+
+    Rationale:                                                                
+                                                                                
+    It is a common practice to have math signs sharing the same width           
+    (preferably the same width as tabular figures accross the entire font       
+    family).                                                                    
+                                                                                
+    This probably comes from the will to avoid additional tabular math signs    
+    knowing that their design can easily share the same width.                  
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/3832
+
+    WARN The most common width is 813 among a set of 4 math glyphs. The         
+         following math glyphs have a different width, though:                  
+                                                                                
+         Width = 729: greater, less                                             
+                                                                                
+         Width = 949: logicalnot                                                
+                                                                                
+         Width = 820: plusminus                                                 
+                                                                                
+         Width = 769: multiply                                                  
+                                                                                
+         Width = 874: divide                                                    
+                                                                                
+         Width = 847: approxequal                                               
+                                                                                
+         Width = 757: greaterequal, lessequal [code: width-outliers]            
+
+    Result: WARN
+
+ >> overlapping_path_segments
+    Check there are no overlapping path segments
+    with equinoxe-Bold.ttf
+
+    Rationale:                                                                
+                                                                                
+    Some rasterizers encounter difficulties when rendering glyphs with          
+    overlapping path segments.                                                  
+                                                                                
+    A path segment is a section of a path defined by two on-curve points. When  
+    two segments share the same coordinates, they are considered overlapping.   
+                                                                                
+    More info: 
+https://github.com/google/fonts/issues/7594#issuecomment-2401909084
+
+    WARN The following glyphs have overlapping path segments:                   
+                                                                                
+                                                                                
+          * uni1EB2 (U+1EB2): B<<565.0,2141.0>-<560.0,2141.0>-<555.0,2141.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1EA8 (U+1EA8): B<<747.0,2072.0>-<742.0,2072.0>-<737.0,2072.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1EA2 (U+1EA2): B<<545.0,1852.0>-<540.0,1852.0>-<535.0,1852.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * C (U+0043): B<<720.0,1427.0>-<715.0,1427.0>-<710.0,1427.0>> has     
+          the same coordinates as a previous segment.                           
+                                                                                
+          * C (U+0043): B<<710.0,1427.0>-<715.0,1427.0>-<720.0,1427.0>> has     
+          the same coordinates as a previous segment.                           
+                                                                                
+          * C (U+0043): B<<721.0,1427.0>-<726.0,1427.0>-<731.0,1427.0>> has     
+          the same coordinates as a previous segment.                           
+                                                                                
+          * Cacute (U+0106): B<<720.0,1427.0>-<715.0,1427.0>-<710.0,1427.0>>    
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * Cacute (U+0106): B<<710.0,1427.0>-<715.0,1427.0>-<720.0,1427.0>>    
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * Cacute (U+0106): B<<721.0,1427.0>-<726.0,1427.0>-<731.0,1427.0>>    
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * Ccaron (U+010C): B<<720.0,1427.0>-<715.0,1427.0>-<710.0,1427.0>>    
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * 968 more.                                                           
+                                                                                
+                                                                                
+         Use -F or --full-lists to disable shortening of long lists. [code:     
+         overlapping-path-segments]                                             
+
+    Result: WARN
+
+ >> overlapping_path_segments
+    Check there are no overlapping path segments
+    with equinoxe-BoldItalic.ttf
+
+    Rationale:                                                                
+                                                                                
+    Some rasterizers encounter difficulties when rendering glyphs with          
+    overlapping path segments.                                                  
+                                                                                
+    A path segment is a section of a path defined by two on-curve points. When  
+    two segments share the same coordinates, they are considered overlapping.   
+                                                                                
+    More info: 
+https://github.com/google/fonts/issues/7594#issuecomment-2401909084
+
+    WARN The following glyphs have overlapping path segments:                   
+                                                                                
+                                                                                
+          * uni1EA2 (U+1EA2): B<<769.0,1851.0>-<764.0,1851.0>-<759.0,1851.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * AE (U+00C6): L<<1051.0,1144.0>--<1047.0,1121.0>> has the same       
+          coordinates as a previous segment.                                    
+                                                                                
+          * AE (U+00C6): L<<959.0,613.0>--<955.0,590.0>> has the same           
+          coordinates as a previous segment.                                    
+                                                                                
+          * AE (U+00C6): L<<748.0,586.0>--<752.0,609.0>> has the same           
+          coordinates as a previous segment.                                    
+                                                                                
+          * AEacute (U+01FC): L<<1051.0,1144.0>--<1047.0,1121.0>> has the       
+          same coordinates as a previous segment.                               
+                                                                                
+          * AEacute (U+01FC): L<<959.0,613.0>--<955.0,590.0>> has the same      
+          coordinates as a previous segment.                                    
+                                                                                
+          * AEacute (U+01FC): L<<748.0,586.0>--<752.0,609.0>> has the same      
+          coordinates as a previous segment.                                    
+                                                                                
+          * B (U+0042): L<<365.0,639.0>--<361.0,615.0>> has the same            
+          coordinates as a previous segment.                                    
+                                                                                
+          * B (U+0042): L<<457.0,1171.0>--<453.0,1148.0>> has the same          
+          coordinates as a previous segment.                                    
+                                                                                
+          * C (U+0043): B<<832.0,1427.0>-<837.0,1427.0>-<843.0,1427.0>> has     
+          the same coordinates as a previous segment.                           
+                                                                                
+          * 824 more.                                                           
+                                                                                
+                                                                                
+         Use -F or --full-lists to disable shortening of long lists. [code:     
+         overlapping-path-segments]                                             
+
+    Result: WARN
+
+ >> overlapping_path_segments
+    Check there are no overlapping path segments
+    with equinoxe-Italic.ttf
+
+    Rationale:                                                                
+                                                                                
+    Some rasterizers encounter difficulties when rendering glyphs with          
+    overlapping path segments.                                                  
+                                                                                
+    A path segment is a section of a path defined by two on-curve points. When  
+    two segments share the same coordinates, they are considered overlapping.   
+                                                                                
+    More info: 
+https://github.com/google/fonts/issues/7594#issuecomment-2401909084
+
+    WARN The following glyphs have overlapping path segments:                   
+                                                                                
+                                                                                
+          * uni1EB2 (U+1EB2): B<<821.0,2113.0>-<817.0,2113.0>-<814.0,2113.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1EA8 (U+1EA8): B<<939.0,2061.0>-<936.0,2061.0>-<932.0,2061.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1EA2 (U+1EA2): B<<731.0,1842.0>-<727.0,1842.0>-<723.0,1842.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * Aring (U+00C5): B<<768.0,1954.0>-<772.0,1954.0>-<776.0,1954.0>>     
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * Aring (U+00C5): B<<784.0,1954.0>-<780.0,1954.0>-<776.0,1954.0>>     
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * AE (U+00C6): L<<877.0,650.0>--<874.0,632.0>> has the same           
+          coordinates as a previous segment.                                    
+                                                                                
+          * AE (U+00C6): L<<683.0,546.0>--<686.0,563.0>> has the same           
+          coordinates as a previous segment.                                    
+                                                                                
+          * AEacute (U+01FC): L<<877.0,650.0>--<874.0,632.0>> has the same      
+          coordinates as a previous segment.                                    
+                                                                                
+          * AEacute (U+01FC): L<<683.0,546.0>--<686.0,563.0>> has the same      
+          coordinates as a previous segment.                                    
+                                                                                
+          * B (U+0042): L<<316.0,648.0>--<313.0,630.0>> has the same            
+          coordinates as a previous segment.                                    
+                                                                                
+          * 1443 more.                                                          
+                                                                                
+                                                                                
+         Use -F or --full-lists to disable shortening of long lists. [code:     
+         overlapping-path-segments]                                             
+
+    Result: WARN
+
+ >> overlapping_path_segments
+    Check there are no overlapping path segments
+    with equinoxe-Light.ttf
+
+    Rationale:                                                                
+                                                                                
+    Some rasterizers encounter difficulties when rendering glyphs with          
+    overlapping path segments.                                                  
+                                                                                
+    A path segment is a section of a path defined by two on-curve points. When  
+    two segments share the same coordinates, they are considered overlapping.   
+                                                                                
+    More info: 
+https://github.com/google/fonts/issues/7594#issuecomment-2401909084
+
+    WARN The following glyphs have overlapping path segments:                   
+                                                                                
+                                                                                
+          * uni1EB2 (U+1EB2): B<<556.0,2096.0>-<553.0,2096.0>-<550.0,2096.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1EB2 (U+1EB2): B<<563.0,2096.0>-<560.0,2096.0>-<557.0,2096.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1EB2 (U+1EB2): B<<557.0,2096.0>-<560.0,2096.0>-<563.0,2096.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1EB4 (U+1EB4): B<<411.0,2043.0>-<414.0,2043.0>-<417.0,2043.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1EA8 (U+1EA8): B<<726.0,2044.0>-<723.0,2044.0>-<720.0,2044.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1EA8 (U+1EA8): B<<733.0,2044.0>-<730.0,2044.0>-<727.0,2044.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1EA8 (U+1EA8): B<<727.0,2044.0>-<730.0,2044.0>-<733.0,2044.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1EA2 (U+1EA2): B<<543.0,1837.0>-<540.0,1837.0>-<537.0,1837.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * Aring (U+00C5): B<<567.0,1904.0>-<564.0,1904.0>-<561.0,1904.0>>     
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * Aring (U+00C5): B<<561.0,1904.0>-<564.0,1904.0>-<567.0,1904.0>>     
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * 1615 more.                                                          
+                                                                                
+                                                                                
+         Use -F or --full-lists to disable shortening of long lists. [code:     
+         overlapping-path-segments]                                             
+
+    Result: WARN
+
+ >> overlapping_path_segments
+    Check there are no overlapping path segments
+    with equinoxe-Regular.ttf
+
+    Rationale:                                                                
+                                                                                
+    Some rasterizers encounter difficulties when rendering glyphs with          
+    overlapping path segments.                                                  
+                                                                                
+    A path segment is a section of a path defined by two on-curve points. When  
+    two segments share the same coordinates, they are considered overlapping.   
+                                                                                
+    More info: 
+https://github.com/google/fonts/issues/7594#issuecomment-2401909084
+
+    WARN The following glyphs have overlapping path segments:                   
+                                                                                
+                                                                                
+          * Abreve (U+0102): B<<572.0,1500.0>-<568.0,1500.0>-<564.0,1500.0>>    
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * Abreve (U+0102): B<<564.0,1500.0>-<560.0,1500.0>-<556.0,1500.0>>    
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1EAE (U+1EAE): B<<572.0,1500.0>-<568.0,1500.0>-<564.0,1500.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1EAE (U+1EAE): B<<564.0,1500.0>-<560.0,1500.0>-<556.0,1500.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1EB6 (U+1EB6): B<<572.0,1543.0>-<568.0,1543.0>-<564.0,1543.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1EB6 (U+1EB6): B<<564.0,1543.0>-<560.0,1543.0>-<556.0,1543.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1EB0 (U+1EB0): B<<572.0,1498.0>-<568.0,1498.0>-<564.0,1498.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1EB0 (U+1EB0): B<<564.0,1498.0>-<560.0,1498.0>-<556.0,1498.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1EB2 (U+1EB2): B<<572.0,1500.0>-<568.0,1500.0>-<564.0,1500.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1EB2 (U+1EB2): B<<564.0,1500.0>-<560.0,1500.0>-<556.0,1500.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * 1272 more.                                                          
+                                                                                
+                                                                                
+         Use -F or --full-lists to disable shortening of long lists. [code:     
+         overlapping-path-segments]                                             
+
+    Result: WARN
+
+ >> overlapping_path_segments
+    Check there are no overlapping path segments
+    with equinoxe-SemiBold.ttf
+
+    Rationale:                                                                
+                                                                                
+    Some rasterizers encounter difficulties when rendering glyphs with          
+    overlapping path segments.                                                  
+                                                                                
+    A path segment is a section of a path defined by two on-curve points. When  
+    two segments share the same coordinates, they are considered overlapping.   
+                                                                                
+    More info: 
+https://github.com/google/fonts/issues/7594#issuecomment-2401909084
+
+    WARN The following glyphs have overlapping path segments:                   
+                                                                                
+                                                                                
+          * uni1EB6 (U+1EB6): B<<562.0,1538.0>-<558.0,1538.0>-<553.0,1538.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1EB6 (U+1EB6): B<<562.0,1538.0>-<567.0,1538.0>-<572.0,1538.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1EB4 (U+1EB4): B<<572.0,1495.0>-<567.0,1495.0>-<562.0,1495.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1EB4 (U+1EB4): B<<562.0,1495.0>-<558.0,1495.0>-<553.0,1495.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1EA8 (U+1EA8): B<<743.0,2065.0>-<738.0,2065.0>-<734.0,2065.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1EA2 (U+1EA2): B<<544.0,1848.0>-<539.0,1848.0>-<535.0,1848.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * Atilde (U+00C3): B<<392.0,1781.0>-<396.0,1781.0>-<401.0,1781.0>>    
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * C (U+0043): B<<723.0,1427.0>-<719.0,1427.0>-<714.0,1427.0>> has     
+          the same coordinates as a previous segment.                           
+                                                                                
+          * C (U+0043): B<<714.0,1427.0>-<719.0,1427.0>-<723.0,1427.0>> has     
+          the same coordinates as a previous segment.                           
+                                                                                
+          * C (U+0043): B<<724.0,1427.0>-<729.0,1427.0>-<733.0,1427.0>> has     
+          the same coordinates as a previous segment.                           
+                                                                                
+          * 836 more.                                                           
+                                                                                
+                                                                                
+         Use -F or --full-lists to disable shortening of long lists. [code:     
+         overlapping-path-segments]                                             
+
+    Result: WARN
+
+ >> soft_hyphen
+    Does the font contain a soft hyphen?
+    with equinoxe-Bold.ttf
+
+    Rationale:                                                                
+                                                                                
+    The 'Soft Hyphen' character (codepoint 0x00AD) is used to mark a            
+    hyphenation possibility within a word in the absence of or overriding       
+    dictionary hyphenation.                                                     
+                                                                                
+    It is sometimes designed empty with no width (such as a control             
+    character), sometimes the same as the traditional hyphen, sometimes double  
+    encoded with the hyphen.                                                    
+                                                                                
+    That being said, it is recommended to not include it in the font at all,    
+    because discretionary hyphenation should be handled at the level of the     
+    shaping engine, not the font. Also, even if present, the software would     
+    not display that character.                                                 
+                                                                                
+    More discussion at:                                                         
+    https://typedrawers.com/discussion/2046/special-dash-things-softhyphen-hor  
+    izontalbar                                                                  
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/4046
+               https://github.com/fonttools/fontbakery/issues/3486
+
+    WARN This font has a 'Soft Hyphen' character. [code: softhyphen]            
+
+    Result: WARN
+
+ >> soft_hyphen
+    Does the font contain a soft hyphen?
+    with equinoxe-BoldItalic.ttf
+
+    Rationale:                                                                
+                                                                                
+    The 'Soft Hyphen' character (codepoint 0x00AD) is used to mark a            
+    hyphenation possibility within a word in the absence of or overriding       
+    dictionary hyphenation.                                                     
+                                                                                
+    It is sometimes designed empty with no width (such as a control             
+    character), sometimes the same as the traditional hyphen, sometimes double  
+    encoded with the hyphen.                                                    
+                                                                                
+    That being said, it is recommended to not include it in the font at all,    
+    because discretionary hyphenation should be handled at the level of the     
+    shaping engine, not the font. Also, even if present, the software would     
+    not display that character.                                                 
+                                                                                
+    More discussion at:                                                         
+    https://typedrawers.com/discussion/2046/special-dash-things-softhyphen-hor  
+    izontalbar                                                                  
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/4046
+               https://github.com/fonttools/fontbakery/issues/3486
+
+    WARN This font has a 'Soft Hyphen' character. [code: softhyphen]            
+
+    Result: WARN
+
+ >> soft_hyphen
+    Does the font contain a soft hyphen?
+    with equinoxe-Italic.ttf
+
+    Rationale:                                                                
+                                                                                
+    The 'Soft Hyphen' character (codepoint 0x00AD) is used to mark a            
+    hyphenation possibility within a word in the absence of or overriding       
+    dictionary hyphenation.                                                     
+                                                                                
+    It is sometimes designed empty with no width (such as a control             
+    character), sometimes the same as the traditional hyphen, sometimes double  
+    encoded with the hyphen.                                                    
+                                                                                
+    That being said, it is recommended to not include it in the font at all,    
+    because discretionary hyphenation should be handled at the level of the     
+    shaping engine, not the font. Also, even if present, the software would     
+    not display that character.                                                 
+                                                                                
+    More discussion at:                                                         
+    https://typedrawers.com/discussion/2046/special-dash-things-softhyphen-hor  
+    izontalbar                                                                  
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/4046
+               https://github.com/fonttools/fontbakery/issues/3486
+
+    WARN This font has a 'Soft Hyphen' character. [code: softhyphen]            
+
+    Result: WARN
+
+ >> soft_hyphen
+    Does the font contain a soft hyphen?
+    with equinoxe-Light.ttf
+
+    Rationale:                                                                
+                                                                                
+    The 'Soft Hyphen' character (codepoint 0x00AD) is used to mark a            
+    hyphenation possibility within a word in the absence of or overriding       
+    dictionary hyphenation.                                                     
+                                                                                
+    It is sometimes designed empty with no width (such as a control             
+    character), sometimes the same as the traditional hyphen, sometimes double  
+    encoded with the hyphen.                                                    
+                                                                                
+    That being said, it is recommended to not include it in the font at all,    
+    because discretionary hyphenation should be handled at the level of the     
+    shaping engine, not the font. Also, even if present, the software would     
+    not display that character.                                                 
+                                                                                
+    More discussion at:                                                         
+    https://typedrawers.com/discussion/2046/special-dash-things-softhyphen-hor  
+    izontalbar                                                                  
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/4046
+               https://github.com/fonttools/fontbakery/issues/3486
+
+    WARN This font has a 'Soft Hyphen' character. [code: softhyphen]            
+
+    Result: WARN
+
+ >> soft_hyphen
+    Does the font contain a soft hyphen?
+    with equinoxe-Regular.ttf
+
+    Rationale:                                                                
+                                                                                
+    The 'Soft Hyphen' character (codepoint 0x00AD) is used to mark a            
+    hyphenation possibility within a word in the absence of or overriding       
+    dictionary hyphenation.                                                     
+                                                                                
+    It is sometimes designed empty with no width (such as a control             
+    character), sometimes the same as the traditional hyphen, sometimes double  
+    encoded with the hyphen.                                                    
+                                                                                
+    That being said, it is recommended to not include it in the font at all,    
+    because discretionary hyphenation should be handled at the level of the     
+    shaping engine, not the font. Also, even if present, the software would     
+    not display that character.                                                 
+                                                                                
+    More discussion at:                                                         
+    https://typedrawers.com/discussion/2046/special-dash-things-softhyphen-hor  
+    izontalbar                                                                  
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/4046
+               https://github.com/fonttools/fontbakery/issues/3486
+
+    WARN This font has a 'Soft Hyphen' character. [code: softhyphen]            
+
+    Result: WARN
+
+ >> soft_hyphen
+    Does the font contain a soft hyphen?
+    with equinoxe-SemiBold.ttf
+
+    Rationale:                                                                
+                                                                                
+    The 'Soft Hyphen' character (codepoint 0x00AD) is used to mark a            
+    hyphenation possibility within a word in the absence of or overriding       
+    dictionary hyphenation.                                                     
+                                                                                
+    It is sometimes designed empty with no width (such as a control             
+    character), sometimes the same as the traditional hyphen, sometimes double  
+    encoded with the hyphen.                                                    
+                                                                                
+    That being said, it is recommended to not include it in the font at all,    
+    because discretionary hyphenation should be handled at the level of the     
+    shaping engine, not the font. Also, even if present, the software would     
+    not display that character.                                                 
+                                                                                
+    More discussion at:                                                         
+    https://typedrawers.com/discussion/2046/special-dash-things-softhyphen-hor  
+    izontalbar                                                                  
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/4046
+               https://github.com/fonttools/fontbakery/issues/3486
+
+    WARN This font has a 'Soft Hyphen' character. [code: softhyphen]            
+
+    Result: WARN
+
+ >> stylisticset_description
+    Ensure Stylistic Sets have description.
+    with equinoxe-Bold.ttf
+
+    Rationale:                                                                
+                                                                                
+    Stylistic sets should provide description text. Programs such as InDesign,  
+    TextEdit and Inkscape use that info to display to the users so that they    
+    know what a given stylistic set offers.                                     
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/3155
+
+    WARN The stylistic set ss01 lacks a description string on the 'name'        
+         table. [code: missing-description]                                     
+
+    Result: WARN
+
+ >> stylisticset_description
+    Ensure Stylistic Sets have description.
+    with equinoxe-BoldItalic.ttf
+
+    Rationale:                                                                
+                                                                                
+    Stylistic sets should provide description text. Programs such as InDesign,  
+    TextEdit and Inkscape use that info to display to the users so that they    
+    know what a given stylistic set offers.                                     
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/3155
+
+    WARN The stylistic set ss01 lacks a description string on the 'name'        
+         table. [code: missing-description]                                     
+
+    Result: WARN
+
+ >> stylisticset_description
+    Ensure Stylistic Sets have description.
+    with equinoxe-Italic.ttf
+
+    Rationale:                                                                
+                                                                                
+    Stylistic sets should provide description text. Programs such as InDesign,  
+    TextEdit and Inkscape use that info to display to the users so that they    
+    know what a given stylistic set offers.                                     
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/3155
+
+    WARN The stylistic set ss01 lacks a description string on the 'name'        
+         table. [code: missing-description]                                     
+
+    Result: WARN
+
+ >> stylisticset_description
+    Ensure Stylistic Sets have description.
+    with equinoxe-Light.ttf
+
+    Rationale:                                                                
+                                                                                
+    Stylistic sets should provide description text. Programs such as InDesign,  
+    TextEdit and Inkscape use that info to display to the users so that they    
+    know what a given stylistic set offers.                                     
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/3155
+
+    WARN The stylistic set ss01 lacks a description string on the 'name'        
+         table. [code: missing-description]                                     
+
+    Result: WARN
+
+ >> stylisticset_description
+    Ensure Stylistic Sets have description.
+    with equinoxe-Regular.ttf
+
+    Rationale:                                                                
+                                                                                
+    Stylistic sets should provide description text. Programs such as InDesign,  
+    TextEdit and Inkscape use that info to display to the users so that they    
+    know what a given stylistic set offers.                                     
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/3155
+
+    WARN The stylistic set ss01 lacks a description string on the 'name'        
+         table. [code: missing-description]                                     
+
+    Result: WARN
+
+ >> stylisticset_description
+    Ensure Stylistic Sets have description.
+    with equinoxe-SemiBold.ttf
+
+    Rationale:                                                                
+                                                                                
+    Stylistic sets should provide description text. Programs such as InDesign,  
+    TextEdit and Inkscape use that info to display to the users so that they    
+    know what a given stylistic set offers.                                     
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/3155
+
+    WARN The stylistic set ss01 lacks a description string on the 'name'        
+         table. [code: missing-description]                                     
+
+    Result: WARN
+
+ >> unreachable_glyphs
+    Check font contains no unreachable glyphs
+    with equinoxe-Bold.ttf
+
+    Rationale:                                                                
+                                                                                
+    Glyphs are either accessible directly through Unicode codepoints or         
+    through substitution rules.                                                 
+                                                                                
+    In Color Fonts, glyphs are also referenced by the COLR table. And           
+    mathematical fonts also reference glyphs via the MATH table.                
+                                                                                
+    Any glyphs not accessible by these means are redundant and serve only to    
+    increase the font's file size.                                              
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/3160
+
+    WARN The following glyphs could not be reached by codepoint or              
+         substitution rules:                                                    
+                                                                                
+                                                                                
+          - A.sc                                                                
+                                                                                
+          - AE.sc                                                               
+                                                                                
+          - B.sc                                                                
+                                                                                
+          - C.sc                                                                
+                                                                                
+          - D.sc                                                                
+                                                                                
+          - E.sc                                                                
+                                                                                
+          - F.sc                                                                
+                                                                                
+          - G.sc                                                                
+                                                                                
+          - H.sc                                                                
+                                                                                
+          - I.sc                                                                
+                                                                                
+          - 19 more.                                                            
+                                                                                
+                                                                                
+         Use -F or --full-lists to disable shortening of long lists. [code:     
+         unreachable-glyphs]                                                    
+
+    Result: WARN
+
+ >> unreachable_glyphs
+    Check font contains no unreachable glyphs
+    with equinoxe-BoldItalic.ttf
+
+    Rationale:                                                                
+                                                                                
+    Glyphs are either accessible directly through Unicode codepoints or         
+    through substitution rules.                                                 
+                                                                                
+    In Color Fonts, glyphs are also referenced by the COLR table. And           
+    mathematical fonts also reference glyphs via the MATH table.                
+                                                                                
+    Any glyphs not accessible by these means are redundant and serve only to    
+    increase the font's file size.                                              
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/3160
+
+    WARN The following glyphs could not be reached by codepoint or              
+         substitution rules:                                                    
+                                                                                
+                                                                                
+          - A.sc                                                                
+                                                                                
+          - AE.sc                                                               
+                                                                                
+          - B.sc                                                                
+                                                                                
+          - C.sc                                                                
+                                                                                
+          - D.sc                                                                
+                                                                                
+          - E.sc                                                                
+                                                                                
+          - F.sc                                                                
+                                                                                
+          - G.sc                                                                
+                                                                                
+          - H.sc                                                                
+                                                                                
+          - I.sc                                                                
+                                                                                
+          - 19 more.                                                            
+                                                                                
+                                                                                
+         Use -F or --full-lists to disable shortening of long lists. [code:     
+         unreachable-glyphs]                                                    
+
+    Result: WARN
+
+ >> unreachable_glyphs
+    Check font contains no unreachable glyphs
+    with equinoxe-Italic.ttf
+
+    Rationale:                                                                
+                                                                                
+    Glyphs are either accessible directly through Unicode codepoints or         
+    through substitution rules.                                                 
+                                                                                
+    In Color Fonts, glyphs are also referenced by the COLR table. And           
+    mathematical fonts also reference glyphs via the MATH table.                
+                                                                                
+    Any glyphs not accessible by these means are redundant and serve only to    
+    increase the font's file size.                                              
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/3160
+
+    WARN The following glyphs could not be reached by codepoint or              
+         substitution rules:                                                    
+                                                                                
+                                                                                
+          - A.sc                                                                
+                                                                                
+          - AE.sc                                                               
+                                                                                
+          - B.sc                                                                
+                                                                                
+          - C.sc                                                                
+                                                                                
+          - D.sc                                                                
+                                                                                
+          - E.sc                                                                
+                                                                                
+          - F.sc                                                                
+                                                                                
+          - G.sc                                                                
+                                                                                
+          - H.sc                                                                
+                                                                                
+          - I.sc                                                                
+                                                                                
+          - 19 more.                                                            
+                                                                                
+                                                                                
+         Use -F or --full-lists to disable shortening of long lists. [code:     
+         unreachable-glyphs]                                                    
+
+    Result: WARN
+
+ >> unreachable_glyphs
+    Check font contains no unreachable glyphs
+    with equinoxe-Light.ttf
+
+    Rationale:                                                                
+                                                                                
+    Glyphs are either accessible directly through Unicode codepoints or         
+    through substitution rules.                                                 
+                                                                                
+    In Color Fonts, glyphs are also referenced by the COLR table. And           
+    mathematical fonts also reference glyphs via the MATH table.                
+                                                                                
+    Any glyphs not accessible by these means are redundant and serve only to    
+    increase the font's file size.                                              
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/3160
+
+    WARN The following glyphs could not be reached by codepoint or              
+         substitution rules:                                                    
+                                                                                
+                                                                                
+          - A.sc                                                                
+                                                                                
+          - AE.sc                                                               
+                                                                                
+          - B.sc                                                                
+                                                                                
+          - C.sc                                                                
+                                                                                
+          - D.sc                                                                
+                                                                                
+          - E.sc                                                                
+                                                                                
+          - F.sc                                                                
+                                                                                
+          - G.sc                                                                
+                                                                                
+          - H.sc                                                                
+                                                                                
+          - I.sc                                                                
+                                                                                
+          - 19 more.                                                            
+                                                                                
+                                                                                
+         Use -F or --full-lists to disable shortening of long lists. [code:     
+         unreachable-glyphs]                                                    
+
+    Result: WARN
+
+ >> unreachable_glyphs
+    Check font contains no unreachable glyphs
+    with equinoxe-Regular.ttf
+
+    Rationale:                                                                
+                                                                                
+    Glyphs are either accessible directly through Unicode codepoints or         
+    through substitution rules.                                                 
+                                                                                
+    In Color Fonts, glyphs are also referenced by the COLR table. And           
+    mathematical fonts also reference glyphs via the MATH table.                
+                                                                                
+    Any glyphs not accessible by these means are redundant and serve only to    
+    increase the font's file size.                                              
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/3160
+
+    WARN The following glyphs could not be reached by codepoint or              
+         substitution rules:                                                    
+                                                                                
+                                                                                
+          - A.sc                                                                
+                                                                                
+          - AE.sc                                                               
+                                                                                
+          - B.sc                                                                
+                                                                                
+          - C.sc                                                                
+                                                                                
+          - D.sc                                                                
+                                                                                
+          - E.sc                                                                
+                                                                                
+          - F.sc                                                                
+                                                                                
+          - G.sc                                                                
+                                                                                
+          - H.sc                                                                
+                                                                                
+          - I.sc                                                                
+                                                                                
+          - 19 more.                                                            
+                                                                                
+                                                                                
+         Use -F or --full-lists to disable shortening of long lists. [code:     
+         unreachable-glyphs]                                                    
+
+    Result: WARN
+
+ >> unreachable_glyphs
+    Check font contains no unreachable glyphs
+    with equinoxe-SemiBold.ttf
+
+    Rationale:                                                                
+                                                                                
+    Glyphs are either accessible directly through Unicode codepoints or         
+    through substitution rules.                                                 
+                                                                                
+    In Color Fonts, glyphs are also referenced by the COLR table. And           
+    mathematical fonts also reference glyphs via the MATH table.                
+                                                                                
+    Any glyphs not accessible by these means are redundant and serve only to    
+    increase the font's file size.                                              
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/3160
+
+    WARN The following glyphs could not be reached by codepoint or              
+         substitution rules:                                                    
+                                                                                
+                                                                                
+          - A.sc                                                                
+                                                                                
+          - AE.sc                                                               
+                                                                                
+          - B.sc                                                                
+                                                                                
+          - C.sc                                                                
+                                                                                
+          - D.sc                                                                
+                                                                                
+          - E.sc                                                                
+                                                                                
+          - F.sc                                                                
+                                                                                
+          - G.sc                                                                
+                                                                                
+          - H.sc                                                                
+                                                                                
+          - I.sc                                                                
+                                                                                
+          - 19 more.                                                            
+                                                                                
+                                                                                
+         Use -F or --full-lists to disable shortening of long lists. [code:     
+         unreachable-glyphs]                                                    
+
+    Result: WARN
+
+
+Total:
+    ERROR: 0
+    FATAL: 0
+    FAIL: 0
+    WARN: 36
+    INFO: 18
+    SKIP: 210
+    PASS: 438
+
+
+
+    Meaning of check results:
+
+    An ERROR is something wrong with FontBakery itself, possibly a bug.
+    A  FATAL is an extremely severe issue that must be addressed immediately.
+    A  FAIL is a problem with the font that must be fixed.
+    A  WARN is something that you should consider addressing.
+    An INFO result simply prints something useful. Typically stats.
+    A  PASS means the font looks good for the given checking routine.
+And a  SKIP happens when the check does not apply to the given font.
+
+    If you get ERRORs, please help us improve the tool by reporting them at
+    https://github.com/fonttools/fontbakery/issues (but other kinds of bug
+    reports and/or feature requests are also always welcome, of course!)
+
+
+
+
+                           ,@.
+                         ,@.@@,.
+                   ,@@,.@@@.  @.@@@,.
+                 ,@@. @@@.     @@. @@,.
+         ,@@@.@,.@.              @.  @@@@,.@.@@,.
+    ,@@.@.     @@.@@.            @,.    .@’ @’  @@,
+  ,@@. @.          .@@.@@@.  @@’                  @,
+ ,@.  @@.                                          @,
+ @.     @,@@,.     ,                             .@@,
+ @,.       .@,@@,.         .@@,.  ,       .@@,  @, @,
+ @.                             .@. @ @@,.    ,      @
+  @,.@@.     @,.      @@,.      @.           @,.    @’
+   @@||@,.  @’@,.       @@,.  @@ @,.        @’@@,  @’
+      \\@@@@’  @,.      @’@@@@’   @@,.   @@@’ //@@@’
+       |||||||| @@,.  @@’ |||||||  |@@@|@||  ||
+        \\\\\\\  ||@@@||  |||||||  |||||||  //
+         |||||||  ||||||  ||||||   ||||||  ||
+          \\\\\\  ||||||  ||||||  ||||||  //
+           ||||||  |||||  |||||   |||||  ||
+            \\\\\  |||||  |||||  |||||  //
+             |||||  ||||  |||||  ||||  ||
+              \\\\  ||||  ||||  ||||  //
+               ||||||||||||||||||||||||
+
+         No check is failing. Get a cupcake!
+       <<Art by Tony de Marco, July 26, 2018>>
+
+DONE!
+  [] 0%
